@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>JavaScript Assignment</title>
+</head>
+
+<body>
+
+
+
+<a href="#" onclick="showAlert()">Click Me</a>
+
+
+
+
+<h2>Click any mobile image</h2>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsgwL7rejGIlR_wVi92gkJPG9Q4Bb79rdLLA&s"
+onclick="showMessage()" width="150">
+
+<img src="https://cf-img-a-in.tosshub.com/sites/visualstory/stories/2023_01/story_18410/assets/1.jpeg?time=1673855767"
+onclick="showMessage()" width="150">
+
+<img src="https://images.hindustantimes.com/tech/rf/image_size_960x540/HT/p2/2018/04/19/Pictures/_9d54b4fa-43d1-11e8-a5d3-1ef93e3dfeed.jpg"
+onclick="showMessage()" width="150">
+
+
+
+<h2>Student Record Table</h2>
+
+<table border="1" id="studentTable">
+
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Class</th>
+<th>Action</th>
+</tr>
+
+</table>
+
+
+
+
+<h2>Image Mouseover Change</h2>
+
+<img
+src="https://kalingatv.com/wp-content/uploads/2024/11/oppo-reno-13.jpg"
+width="200"
+onmouseover="changeImage(this)"
+onmouseout="resetImage(this)"
+>
+
+
+
+
+<h2>Counter App</h2>
+
+<h1 id="counterValue">0</h1>
+
+<button onclick="increaseCounter()">Increase</button>
+
+<button onclick="decreaseCounter()">Decrease</button>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
